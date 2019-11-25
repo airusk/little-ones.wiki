@@ -24,8 +24,7 @@ Besides the entry file, there will be a directory holding objects that will inhe
 The instigator object will be the player interacting with their mouse while the receptors are non-playable objects. Both of which will inherit from behaviors and objects.
 
 ## Implementation Timeline
-* Day 1: Setup all necessary Node modules, including getting webpack up and running and setting up a basic HTML5 Canvas animation. Write a basic entry file, webpack config, and be able to interact with canvas through path. Learn the basics of game loops/animations using vanilla JS. Goals for the day:
-* Learn enough HTML5 Canvas to render an animation.
+* Day 1: Setup all necessary Node modules, including getting webpack up and running and setting up a basic HTML5 Canvas animation. Write a basic entry file, webpack config, and be able to interact with canvas through path. Learn the basics of game loops/animations using vanilla JS. Goals for the day: Learn enough HTML5 Canvas to render an animation.
 * Day 2: Setup the framework for objects to inherit behaviors. Create a couple different behaviors and link them to objects.
 * Day 3: Enable user interactivity and create a control scheme.
 * Day 4: Style the instigator and receptor objects. Create a few simple levels or sample behavior scenes.
