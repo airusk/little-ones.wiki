@@ -12,7 +12,7 @@ A production README
 
 ## Wireframes
 This app will consist of a single screen for the animation/game and a hover over modal for instructions/about.
-
+![wireframe.jpeg](https://github.com/airusk/little-ones/blob/master/wiki-assets/wireframe.jpg)
 ## Architecture and Technologies
 This project will be implemented with the following technologies:
 * `JavaScript` for game logic
